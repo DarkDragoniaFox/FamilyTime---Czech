@@ -340,9 +340,9 @@
     "\\AThe\\ pickup\\ did\\ not\\ finish\\.\\ Press\\ ([^\\n]+?)\\ on\\ the\\ marked\\ plank\\ again\\.\\z": "Vlče prkno nezvedlo. Namiř zaměřovač na označené prkno a znovu stiskni tlačítko ($1) pro interakci.",
     "\\AThe\\ build\\ did\\ not\\ finish\\.\\ Press\\ ([^\\n]+?)\\ on\\ the\\ floor\\ preview\\ again\\.\\z": "Podlaha není dokončena. Zaměř náhled podlahy a znovu stiskni tlačítko ($1).",
 	
-	"__comment__": "Перевод для модификации Pup Trampolines",
-	"Small Trampoline": "Батутик",
-	"Trampoline": "Батут",
-	"Large Trampoline": "Батутище"
+	"__comment__": "Překlad pro mód Pup Trampolines",
+	"Small Trampoline": "Malá trampolína",
+	"Trampoline": "Trampolína",
+	"Large Trampoline": "Velká trampolína"
   }
 }
